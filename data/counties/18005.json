@@ -4,13 +4,14 @@
   "state": "IN",
   "clusters": [],
   "coverage": {
-    "lastScan": "2026-11-25T12:31:05.722Z",
+    "lastScan": "2026-11-30T00:49:50.377Z",
     "windowDays": 365,
     "sourcesChecked": 32,
     "sourcesFailed": [
       "la-ldh",
       "me-dhhs",
       "ms-msdh",
+      "grassroots-hr",
       "cook-me",
       "santaclara-me",
       "sandiego-me",
