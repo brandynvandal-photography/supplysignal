@@ -4,14 +4,13 @@
   "state": "MI",
   "clusters": [],
   "coverage": {
-    "lastScan": "2026-11-30T00:49:50.315Z",
+    "lastScan": "2026-11-30T03:26:02.890Z",
     "windowDays": 365,
     "sourcesChecked": 32,
     "sourcesFailed": [
       "la-ldh",
       "me-dhhs",
       "ms-msdh",
-      "grassroots-hr",
       "cook-me",
       "santaclara-me",
       "sandiego-me",
