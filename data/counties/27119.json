@@ -4,14 +4,13 @@
   "state": "MN",
   "clusters": [],
   "coverage": {
-    "lastScan": "2026-11-27T03:26:10.513Z",
+    "lastScan": "2026-12-01T00:56:10.894Z",
     "windowDays": 365,
     "sourcesChecked": 32,
     "sourcesFailed": [
       "la-ldh",
       "me-dhhs",
       "ms-msdh",
-      "grassroots-hr",
       "cook-me",
       "santaclara-me",
       "sandiego-me",
