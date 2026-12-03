@@ -12,8 +12,8 @@
     "lastModified": "Wed, 02 Dec 2026 16:11:53 GMT"
   },
   "dc-doh": {
-    "etag": "W/\"1796255277\"",
-    "lastModified": "Wed, 02 Dec 2026 23:47:57 GMT"
+    "etag": "W/\"1796267183\"",
+    "lastModified": "Thu, 03 Dec 2026 03:06:23 GMT"
   },
   "de-dhss": {
     "etag": "\"6c04e6472506890dbad5507b7fd3e7f1-gzip\"",
@@ -37,15 +37,15 @@
   },
   "ks-kdhe": {
     "etag": null,
-    "lastModified": "Thu, 03 Dec 2026 00:47:18 GMT"
+    "lastModified": "Thu, 03 Dec 2026 03:23:30 GMT"
   },
   "me-dhhs": {
     "etag": "\"1792098991\"",
     "lastModified": "Thu, 15 Oct 2026 21:16:31 GMT"
   },
   "mn-mdh": {
-    "etag": "W/\"1796251093\"",
-    "lastModified": "Wed, 02 Dec 2026 22:38:13 GMT"
+    "etag": "W/\"1796266648\"",
+    "lastModified": "Thu, 03 Dec 2026 02:57:28 GMT"
   },
   "ms-msdh": {
     "etag": "\"0dc85591267dd1:0\"",
@@ -76,8 +76,8 @@
     "lastModified": "Wed, 02 Dec 2026 17:40:18 GMT"
   },
   "wa-doh": {
-    "etag": "\"1796255244\"",
-    "lastModified": "Wed, 02 Dec 2026 23:47:24 GMT"
+    "etag": "\"1796267866\"",
+    "lastModified": "Thu, 03 Dec 2026 03:17:46 GMT"
   },
   "wi-dhs": {
     "etag": "\"1796257048\"",
