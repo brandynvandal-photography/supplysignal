@@ -4,13 +4,14 @@
   "state": "TN",
   "clusters": [],
   "coverage": {
-    "lastScan": "2026-12-04T01:01:16.991Z",
+    "lastScan": "2026-12-04T03:20:04.660Z",
     "windowDays": 365,
     "sourcesChecked": 32,
     "sourcesFailed": [
       "la-ldh",
       "me-dhhs",
       "ms-msdh",
+      "rebel-hr",
       "cook-me",
       "santaclara-me",
       "sandiego-me",
