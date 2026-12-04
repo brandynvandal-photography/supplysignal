@@ -12,16 +12,16 @@
     "lastModified": "Wed, 02 Dec 2026 16:11:53 GMT"
   },
   "dc-doh": {
-    "etag": "W/\"1796386152\"",
-    "lastModified": "Fri, 04 Dec 2026 12:09:12 GMT"
+    "etag": "W/\"1796397274\"",
+    "lastModified": "Fri, 04 Dec 2026 15:14:34 GMT"
   },
   "de-dhss": {
-    "etag": "\"2ddcb99767d4a2a1286779929b8edbe7-gzip\"",
-    "lastModified": "Thu, 03 Dec 2026 21:10:14 GMT"
+    "etag": "\"8a81a9aae8e6a93e526568edd52d64e6-gzip\"",
+    "lastModified": "Fri, 04 Dec 2026 14:46:25 GMT"
   },
   "fl-doh": {
-    "etag": "\"500f3fec53a012cc184cd30b0ada483a\"",
-    "lastModified": "Thu, 03 Dec 2026 21:52:23 GMT"
+    "etag": "W/\"7baaf604dc3ed8cd056d877947dce164\"",
+    "lastModified": "Fri, 04 Dec 2026 14:12:27 GMT"
   },
   "ga-dph": {
     "etag": "W/\"1796295478\"",
@@ -37,15 +37,15 @@
   },
   "ks-kdhe": {
     "etag": null,
-    "lastModified": "Fri, 04 Dec 2026 12:20:45 GMT"
+    "lastModified": "Fri, 04 Dec 2026 15:14:58 GMT"
   },
   "me-dhhs": {
     "etag": "\"1792098991\"",
     "lastModified": "Thu, 15 Oct 2026 21:16:31 GMT"
   },
   "mn-mdh": {
-    "etag": "W/\"1796367837\"",
-    "lastModified": "Fri, 04 Dec 2026 07:03:57 GMT"
+    "etag": "W/\"1796396637\"",
+    "lastModified": "Fri, 04 Dec 2026 15:03:57 GMT"
   },
   "ms-msdh": {
     "etag": "\"0dc85591267dd1:0\"",
@@ -56,16 +56,16 @@
     "lastModified": "Mon, 11 May 2026 11:12:25 GMT"
   },
   "nc-dhhs": {
-    "etag": "\"1796334278\"",
-    "lastModified": "Thu, 03 Dec 2026 21:44:38 GMT"
+    "etag": "\"1796395533\"",
+    "lastModified": "Fri, 04 Dec 2026 14:45:33 GMT"
   },
   "nd-hhs": {
-    "etag": "\"1796365432\"",
-    "lastModified": "Fri, 04 Dec 2026 06:23:52 GMT"
+    "etag": "\"1796397053\"",
+    "lastModified": "Fri, 04 Dec 2026 15:10:53 GMT"
   },
   "ri-doh": {
-    "etag": "W/\"1796334325\"",
-    "lastModified": "Thu, 03 Dec 2026 21:45:25 GMT"
+    "etag": "W/\"1796397300\"",
+    "lastModified": "Fri, 04 Dec 2026 15:15:00 GMT"
   },
   "ut-dhhs": {
     "etag": "\"2925e553b04f73c90a0585ce571c1632\"",
@@ -80,8 +80,8 @@
     "lastModified": "Fri, 04 Dec 2026 02:01:31 GMT"
   },
   "wi-dhs": {
-    "etag": "\"1796368436\"",
-    "lastModified": "Fri, 04 Dec 2026 07:13:56 GMT"
+    "etag": "\"1796395683\"",
+    "lastModified": "Fri, 04 Dec 2026 14:48:03 GMT"
   },
   "wv-oeps": {
     "etag": "\"1796246321\"",
@@ -92,8 +92,8 @@
     "lastModified": "Thu, 03 Dec 2026 22:55:44 GMT"
   },
   "grassroots-hr": {
-    "etag": "\"03ebfc94fda501b81604cf5fb5688144\"",
-    "lastModified": "Sun, 22 Nov 2026 21:14:06 GMT"
+    "etag": "\"bb88b5a2ac05b76b3dbc1fe821285d07\"",
+    "lastModified": "Fri, 04 Dec 2026 13:57:08 GMT"
   },
   "rebel-hr": {
     "etag": null,
