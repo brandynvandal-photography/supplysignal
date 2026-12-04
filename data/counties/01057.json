@@ -4,14 +4,13 @@
   "state": "AL",
   "clusters": [],
   "coverage": {
-    "lastScan": "2026-11-29T06:31:36.042Z",
+    "lastScan": "2026-12-04T18:27:01.979Z",
     "windowDays": 365,
     "sourcesChecked": 32,
     "sourcesFailed": [
       "la-ldh",
       "me-dhhs",
       "ms-msdh",
-      "grassroots-hr",
       "cook-me",
       "santaclara-me",
       "sandiego-me",
