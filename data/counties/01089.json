@@ -4,18 +4,16 @@
   "state": "AL",
   "clusters": [],
   "coverage": {
-    "lastScan": "2026-11-29T06:31:36.049Z",
+    "lastScan": "2026-12-05T00:45:21.351Z",
     "windowDays": 365,
     "sourcesChecked": 32,
     "sourcesFailed": [
       "la-ldh",
       "me-dhhs",
       "ms-msdh",
-      "grassroots-hr",
       "cook-me",
       "santaclara-me",
-      "sandiego-me",
-      "google-news"
+      "sandiego-me"
     ],
     "scanned": true,
     "disclaimer": "Aggregated from public reporting and not independently verified. Many changes in local drug supply are never publicly announced, and reporting lags reality. No alerts does not mean a safe supply."
