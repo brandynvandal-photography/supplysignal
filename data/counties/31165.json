@@ -4,7 +4,7 @@
   "state": "NE",
   "clusters": [],
   "coverage": {
-    "lastScan": "2026-12-02T03:30:21.487Z",
+    "lastScan": "2026-12-06T18:26:08.407Z",
     "windowDays": 365,
     "sourcesChecked": 32,
     "sourcesFailed": [
@@ -12,6 +12,7 @@
       "me-dhhs",
       "ms-msdh",
       "cook-me",
+      "allegheny-me",
       "santaclara-me",
       "sandiego-me",
       "google-news"
