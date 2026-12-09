@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T03:21:29.704Z",
+  "generated": "2026-12-09T06:30:13.057Z",
   "disclaimer": "Aggregated from public reporting and not independently verified. Many changes in local drug supply are never publicly announced, and reporting lags reality. No alerts does not mean a safe supply.",
   "counties": {
     "10001": {
@@ -2065,7 +2065,7 @@
       "s": "IL",
       "c": 0,
       "sev": null,
-      "t": "2026-12-09T03:21:29.702Z"
+      "t": "2026-12-09T06:30:13.053Z"
     },
     "17033": {
       "n": "Crawford County",
@@ -10031,7 +10031,7 @@
       "s": "NV",
       "c": 0,
       "sev": null,
-      "t": "2026-12-09T00:41:54.132Z"
+      "t": "2026-12-09T06:30:13.054Z"
     },
     "32005": {
       "n": "Douglas County",
@@ -13510,7 +13510,7 @@
       "s": "PA",
       "c": 0,
       "sev": null,
-      "t": "2026-12-09T03:21:29.703Z"
+      "t": "2026-12-09T06:30:13.056Z"
     },
     "42005": {
       "n": "Armstrong County",
@@ -13853,7 +13853,7 @@
       "s": "PA",
       "c": 0,
       "sev": null,
-      "t": "2026-12-09T03:21:29.703Z"
+      "t": "2026-12-09T06:30:13.053Z"
     },
     "42103": {
       "n": "Pike County",
@@ -15015,7 +15015,7 @@
       "s": "TN",
       "c": 0,
       "sev": null,
-      "t": "2026-12-09T03:21:29.700Z"
+      "t": "2026-12-09T06:30:13.050Z"
     },
     "47067": {
       "n": "Hancock County",
@@ -16156,7 +16156,7 @@
       "s": "TX",
       "c": 0,
       "sev": null,
-      "t": "2026-12-09T00:41:54.133Z"
+      "t": "2026-12-09T06:30:13.055Z"
     },
     "48203": {
       "n": "Harrison County",
@@ -18578,7 +18578,7 @@
       "s": "WA",
       "c": 0,
       "sev": null,
-      "t": "2026-12-09T00:41:54.131Z"
+      "t": "2026-12-09T06:30:13.054Z"
     },
     "53035": {
       "n": "Kitsap County",
@@ -20734,7 +20734,7 @@
       "s": "AZ",
       "c": 0,
       "sev": null,
-      "t": "2026-12-09T03:21:29.701Z"
+      "t": "2026-12-09T06:30:13.051Z"
     },
     "04015": {
       "n": "Mohave County",
@@ -21441,7 +21441,7 @@
       "s": "CA",
       "c": 0,
       "sev": null,
-      "t": "2026-12-09T03:21:29.702Z"
+      "t": "2026-12-09T06:30:13.052Z"
     },
     "06039": {
       "n": "Madera County",

@@ -37,7 +37,7 @@
   },
   "ks-kdhe": {
     "etag": null,
-    "lastModified": "Wed, 09 Dec 2026 03:20:16 GMT"
+    "lastModified": "Wed, 09 Dec 2026 06:28:10 GMT"
   },
   "me-dhhs": {
     "etag": "\"1792098991\"",
@@ -80,8 +80,8 @@
     "lastModified": "Wed, 09 Dec 2026 01:43:02 GMT"
   },
   "wi-dhs": {
-    "etag": "\"1796774683\"",
-    "lastModified": "Wed, 09 Dec 2026 00:04:43 GMT"
+    "etag": "\"1796786634\"",
+    "lastModified": "Wed, 09 Dec 2026 03:23:54 GMT"
   },
   "wv-oeps": {
     "etag": "\"1796742877\"",
@@ -120,7 +120,7 @@
     "lastModified": "Tue, 08 Dec 2026 19:21:08 GMT"
   },
   "ok-tulsa-thd": {
-    "etag": "\"3784e14018a4a56dbdeb7cc2c303595d\"",
-    "lastModified": "Wed, 02 Dec 2026 22:22:51 GMT"
+    "etag": "\"4f4512a4d5c006d5105ecdfa4e1e509f\"",
+    "lastModified": "Wed, 09 Dec 2026 05:53:10 GMT"
   }
 }
