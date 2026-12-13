@@ -1,22 +1,21 @@
 {
-  "generated": "2026-12-13T18:26:28.133Z",
+  "generated": "2026-12-13T21:21:06.111Z",
   "windowDays": 365,
   "disclaimer": "Aggregated from public reporting and not independently verified. Many changes in local drug supply are never publicly announced, and reporting lags reality. No alerts does not mean a safe supply.",
   "countyCount": 3231,
   "coverage": {
-    "lastScan": "2026-12-13T18:26:27.839Z",
+    "lastScan": "2026-12-13T21:21:05.577Z",
     "sourcesChecked": 32,
     "sourcesFailed": [
       "la-ldh",
       "me-dhhs",
       "ms-msdh",
-      "grassroots-hr",
       "cook-me",
       "santaclara-me",
       "sandiego-me",
       "google-news"
     ],
-    "countiesScanned": 101
+    "countiesScanned": 42
   },
   "clusters": [
     {
