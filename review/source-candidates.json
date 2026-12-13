@@ -1,6 +1,6 @@
 {
   "_note": "GENERATED weekly by scripts/discover-sources.mjs from the Socrata Discovery API. Nothing here is ingested; a person reads it. `latest` is max(date column) reported by the dataset's own endpoint - the number that separates a live source from a stale archive. To reject one for good, move it into `dismissed` with a reason.",
-  "generated": "2026-12-06T04:24:04.480Z",
+  "generated": "2026-12-13T04:30:44.964Z",
   "queries": [
     "\"medical examiner\" overdose",
     "\"overdose deaths\"",
@@ -21,26 +21,26 @@
       "domain": "data.cdc.gov",
       "name": "Vital Statistics Early Release",
       "permalink": "https://data.cdc.gov/d/uy5v-d493",
-      "updatedAt": "2026-11-18T14:59:57.000Z",
+      "updatedAt": "2026-12-09T20:02:33.000Z",
       "category": "National Center for Health Statistics",
       "description": "This dataset provides provisional birth rates, infant mortality rates, maternal mortality rates, and death rates for selected leading causes for the United States. Data are presented with a 1-month lag for births and 3-month lag for deaths. Drug overdose deaths have a 6-month lag.",
       "columns": [
-        "Rate",
-        "Unit",
-        "Significant",
-        "Indicator",
-        "Year and month",
-        "Race and Hispanic origin",
-        "Group",
         "flag",
+        "Unit",
+        "Indicator",
+        "Race and Hispanic origin",
+        "Time period",
+        "Rate",
+        "Year and month",
         "Natality Topic",
-        "Time period"
+        "Significant",
+        "Group"
       ],
-      "dateColumn": null,
+      "dateColumn": "Year and month",
       "noisy": false,
       "latest": null,
       "rows": null,
-      "note": "no date column"
+      "note": "freshness query failed: HTTP 403"
     }
   ],
   "dismissed": [
