@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T18:17:03.534Z",
+  "generated": "2026-12-17T21:13:53.411Z",
   "disclaimer": "Aggregated from public reporting and not independently verified. Many changes in local drug supply are never publicly announced, and reporting lags reality. No alerts does not mean a safe supply.",
   "counties": {
     "10001": {
@@ -13510,7 +13510,7 @@
       "s": "PA",
       "c": 0,
       "sev": null,
-      "t": "2026-12-17T18:17:03.534Z"
+      "t": "2026-12-17T21:13:53.409Z"
     },
     "42005": {
       "n": "Armstrong County",
@@ -13853,7 +13853,7 @@
       "s": "PA",
       "c": 0,
       "sev": null,
-      "t": "2026-12-17T18:17:03.529Z"
+      "t": "2026-12-17T21:13:53.411Z"
     },
     "42103": {
       "n": "Pike County",
