@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T06:23:02.906Z",
+  "generated": "2026-12-24T09:16:04.144Z",
   "disclaimer": "Aggregated from public reporting and not independently verified. Many changes in local drug supply are never publicly announced, and reporting lags reality. No alerts does not mean a safe supply.",
   "counties": {
     "10001": {
@@ -2065,7 +2065,7 @@
       "s": "IL",
       "c": 0,
       "sev": null,
-      "t": "2026-12-24T06:23:02.904Z"
+      "t": "2026-12-24T09:16:04.141Z"
     },
     "17033": {
       "n": "Crawford County",
@@ -13510,7 +13510,7 @@
       "s": "PA",
       "c": 0,
       "sev": null,
-      "t": "2026-12-24T06:23:02.904Z"
+      "t": "2026-12-24T09:16:04.143Z"
     },
     "42005": {
       "n": "Armstrong County",
@@ -13853,7 +13853,7 @@
       "s": "PA",
       "c": 0,
       "sev": null,
-      "t": "2026-12-24T06:23:02.905Z"
+      "t": "2026-12-24T09:16:04.142Z"
     },
     "42103": {
       "n": "Pike County",
@@ -15015,7 +15015,7 @@
       "s": "TN",
       "c": 0,
       "sev": null,
-      "t": "2026-12-24T06:23:02.901Z"
+      "t": "2026-12-24T09:16:04.138Z"
     },
     "47067": {
       "n": "Hancock County",
@@ -18578,7 +18578,7 @@
       "s": "WA",
       "c": 0,
       "sev": null,
-      "t": "2026-12-23T21:16:08.624Z"
+      "t": "2026-12-24T09:16:04.143Z"
     },
     "53035": {
       "n": "Kitsap County",
@@ -20734,7 +20734,7 @@
       "s": "AZ",
       "c": 0,
       "sev": null,
-      "t": "2026-12-24T06:23:02.902Z"
+      "t": "2026-12-24T09:16:04.139Z"
     },
     "04015": {
       "n": "Mohave County",
@@ -21441,7 +21441,7 @@
       "s": "CA",
       "c": 0,
       "sev": null,
-      "t": "2026-12-24T06:23:02.903Z"
+      "t": "2026-12-24T09:16:04.141Z"
     },
     "06039": {
       "n": "Madera County",
