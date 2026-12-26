@@ -4,13 +4,14 @@
   "state": "CA",
   "clusters": [],
   "coverage": {
-    "lastScan": "2026-12-26T00:40:46.732Z",
+    "lastScan": "2026-12-26T06:31:01.533Z",
     "windowDays": 365,
     "sourcesChecked": 32,
     "sourcesFailed": [
       "la-ldh",
       "me-dhhs",
       "ms-msdh",
+      "cdc-mmwr",
       "cook-me",
       "santaclara-me",
       "sandiego-me",
