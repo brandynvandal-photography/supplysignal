@@ -1,6 +1,65 @@
 {
   "runs": [
     {
+      "started": "2026-12-27T06:19:46.586Z",
+      "fetched": 890,
+      "notModified": 19,
+      "dropped": {
+        "prefilter": 800,
+        "outside_window": 21,
+        "evidence_not_a_supply_finding": 9,
+        "undated": 25,
+        "foreign_year": 1,
+        "low_confidence": 11,
+        "evidence_no_named_originator": 15
+      },
+      "published": 8,
+      "escalated": 6,
+      "reviewed": 0,
+      "llmCalls": 0,
+      "llmTokens": {
+        "input": 0,
+        "output": 0
+      },
+      "sourcesFailed": [
+        "la-ldh",
+        "me-dhhs",
+        "ms-msdh",
+        "cook-me",
+        "santaclara-me",
+        "sandiego-me",
+        "google-news"
+      ],
+      "socrataToken": "set",
+      "medex": {
+        "allegheny-me": {
+          "items": 0,
+          "latest": "2026-09-30",
+          "lagDays": 88,
+          "recent": 52,
+          "baseline": 253,
+          "cached": true
+        }
+      },
+      "philly": {
+        "seen": 26,
+        "dated": 18
+      },
+      "radar": {
+        "issues": 2,
+        "findings": 8
+      },
+      "publishedUnreviewed": 6,
+      "publishedStatewide": 0,
+      "publishedRegional": 8,
+      "finished": "2026-12-27T06:30:40.503Z",
+      "newClusters": 0,
+      "bundle": {
+        "clusters": 9,
+        "bytes": 1901
+      }
+    },
+    {
       "started": "2026-12-27T03:16:32.016Z",
       "fetched": 1176,
       "notModified": 21,
@@ -9768,64 +9827,6 @@
       "bundle": {
         "clusters": 9,
         "bytes": 1892
-      }
-    },
-    {
-      "started": "2026-12-06T06:21:23.860Z",
-      "fetched": 968,
-      "notModified": 20,
-      "dropped": {
-        "prefilter": 890,
-        "evidence_not_a_supply_finding": 10,
-        "outside_window": 19,
-        "undated": 25,
-        "foreign_year": 1,
-        "evidence_no_named_originator": 11
-      },
-      "published": 8,
-      "escalated": 10,
-      "reviewed": 4,
-      "llmCalls": 0,
-      "llmTokens": {
-        "input": 0,
-        "output": 0
-      },
-      "sourcesFailed": [
-        "la-ldh",
-        "me-dhhs",
-        "ms-msdh",
-        "cook-me",
-        "santaclara-me",
-        "sandiego-me",
-        "google-news"
-      ],
-      "socrataToken": "set",
-      "medex": {
-        "allegheny-me": {
-          "items": 0,
-          "latest": "2026-09-30",
-          "lagDays": 67,
-          "recent": 48,
-          "baseline": 253,
-          "cached": true
-        }
-      },
-      "philly": {
-        "seen": 25,
-        "dated": 17
-      },
-      "radar": {
-        "issues": 2,
-        "findings": 8
-      },
-      "publishedUnreviewed": 6,
-      "publishedStatewide": 0,
-      "publishedRegional": 8,
-      "finished": "2026-12-06T06:31:15.259Z",
-      "newClusters": 0,
-      "bundle": {
-        "clusters": 9,
-        "bytes": 1900
       }
     }
   ]
