@@ -4,15 +4,13 @@
   "state": "MD",
   "clusters": [],
   "coverage": {
-    "lastScan": "2026-12-27T12:24:04.574Z",
+    "lastScan": "2026-12-27T15:19:02.603Z",
     "windowDays": 365,
     "sourcesChecked": 32,
     "sourcesFailed": [
       "la-ldh",
       "me-dhhs",
       "ms-msdh",
-      "mt-dphhs",
-      "grassroots-hr",
       "cook-me",
       "santaclara-me",
       "sandiego-me",
