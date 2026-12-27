@@ -4,11 +4,10 @@
   "state": "NY",
   "clusters": [],
   "coverage": {
-    "lastScan": "2026-12-26T21:16:31.608Z",
+    "lastScan": "2026-12-27T00:44:51.062Z",
     "windowDays": 365,
     "sourcesChecked": 32,
     "sourcesFailed": [
-      "de-dhss",
       "la-ldh",
       "me-dhhs",
       "ms-msdh",
