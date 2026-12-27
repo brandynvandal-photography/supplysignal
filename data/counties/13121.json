@@ -4,7 +4,7 @@
   "state": "GA",
   "clusters": [],
   "coverage": {
-    "lastScan": "2026-12-19T18:21:36.433Z",
+    "lastScan": "2026-12-27T03:26:06.711Z",
     "windowDays": 365,
     "sourcesChecked": 32,
     "sourcesFailed": [
