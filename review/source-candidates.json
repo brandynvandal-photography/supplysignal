@@ -1,6 +1,6 @@
 {
   "_note": "GENERATED weekly by scripts/discover-sources.mjs from the Socrata Discovery API. Nothing here is ingested; a person reads it. `latest` is max(date column) reported by the dataset's own endpoint - the number that separates a live source from a stale archive. To reject one for good, move it into `dismissed` with a reason.",
-  "generated": "2026-12-20T04:22:14.487Z",
+  "generated": "2026-12-27T04:23:08.672Z",
   "queries": [
     "\"medical examiner\" overdose",
     "\"overdose deaths\"",
@@ -25,16 +25,16 @@
       "category": "National Center for Health Statistics",
       "description": "This dataset provides provisional birth rates, infant mortality rates, maternal mortality rates, and death rates for selected leading causes for the United States. Data are presented with a 1-month lag for births and 3-month lag for deaths. Drug overdose deaths have a 6-month lag.",
       "columns": [
-        "flag",
-        "Significant",
-        "Year and month",
-        "Indicator",
-        "Natality Topic",
-        "Race and Hispanic origin",
-        "Time period",
         "Rate",
-        "Unit",
-        "Group"
+        "Time period",
+        "Race and Hispanic origin",
+        "Natality Topic",
+        "Year and month",
+        "Significant",
+        "flag",
+        "Group",
+        "Indicator",
+        "Unit"
       ],
       "dateColumn": "Year and month",
       "noisy": false,
