@@ -4,13 +4,14 @@
   "state": "MO",
   "clusters": [],
   "coverage": {
-    "lastScan": "2026-12-21T21:20:43.633Z",
+    "lastScan": "2026-12-28T21:20:01.131Z",
     "windowDays": 365,
     "sourcesChecked": 32,
     "sourcesFailed": [
       "la-ldh",
       "me-dhhs",
       "ms-msdh",
+      "nd-hhs",
       "cook-me",
       "santaclara-me",
       "sandiego-me",
