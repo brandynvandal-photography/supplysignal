@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T21:19:07.489Z",
+  "generated": "2026-12-30T00:32:06.834Z",
   "disclaimer": "Aggregated from public reporting and not independently verified. Many changes in local drug supply are never publicly announced, and reporting lags reality. No alerts does not mean a safe supply.",
   "counties": {
     "10001": {
@@ -13510,7 +13510,7 @@
       "s": "PA",
       "c": 0,
       "sev": null,
-      "t": "2026-12-29T21:19:07.475Z"
+      "t": "2026-12-30T00:32:06.833Z"
     },
     "42005": {
       "n": "Armstrong County",
@@ -13853,7 +13853,7 @@
       "s": "PA",
       "c": 0,
       "sev": null,
-      "t": "2026-12-29T21:19:07.464Z"
+      "t": "2026-12-30T00:32:06.834Z"
     },
     "42103": {
       "n": "Pike County",
@@ -15015,7 +15015,7 @@
       "s": "TN",
       "c": 0,
       "sev": null,
-      "t": "2026-12-29T21:19:07.461Z"
+      "t": "2026-12-30T00:32:06.831Z"
     },
     "47067": {
       "n": "Hancock County",
@@ -20734,7 +20734,7 @@
       "s": "AZ",
       "c": 0,
       "sev": null,
-      "t": "2026-12-29T21:19:07.462Z"
+      "t": "2026-12-30T00:32:06.833Z"
     },
     "04015": {
       "n": "Mohave County",
