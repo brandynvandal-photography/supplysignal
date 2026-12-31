@@ -4,16 +4,13 @@
   "state": "CO",
   "clusters": [],
   "coverage": {
-    "lastScan": "2026-12-31T09:22:02.195Z",
+    "lastScan": "2026-12-31T12:24:12.056Z",
     "windowDays": 365,
     "sourcesChecked": 32,
     "sourcesFailed": [
       "la-ldh",
       "me-dhhs",
       "ms-msdh",
-      "mt-dphhs",
-      "nd-hhs",
-      "grassroots-hr",
       "cook-me",
       "santaclara-me",
       "sandiego-me",
