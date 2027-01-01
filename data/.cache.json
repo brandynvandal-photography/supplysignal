@@ -12,8 +12,8 @@
     "lastModified": "Thu, 31 Dec 2026 00:39:31 GMT"
   },
   "dc-doh": {
-    "etag": "W/\"1798755310\"",
-    "lastModified": "Thu, 31 Dec 2026 22:15:10 GMT"
+    "etag": "W/\"1798776916\"",
+    "lastModified": "Fri, 01 Jan 2027 04:15:16 GMT"
   },
   "de-dhss": {
     "etag": "\"678acf07131a2c98f4d07bb11d91b3da-gzip\"",
@@ -37,7 +37,7 @@
   },
   "ks-kdhe": {
     "etag": null,
-    "lastModified": "Fri, 01 Jan 2027 03:17:50 GMT"
+    "lastModified": "Fri, 01 Jan 2027 06:22:40 GMT"
   },
   "me-dhhs": {
     "etag": "\"1792098991\"",
@@ -100,8 +100,8 @@
     "lastModified": "Wed, 07 Oct 2026 17:59:47 GMT"
   },
   "sc-dph": {
-    "etag": "\"1798749667\"",
-    "lastModified": "Thu, 31 Dec 2026 20:41:07 GMT"
+    "etag": "\"1798751448\"",
+    "lastModified": "Thu, 31 Dec 2026 21:10:48 GMT"
   },
   "cdc-mmwr": {
     "etag": null,
