@@ -40,13 +40,15 @@
     }
   ],
   "coverage": {
-    "lastScan": "2027-01-02T12:21:10.456Z",
+    "lastScan": "2027-01-02T15:21:58.319Z",
     "windowDays": 365,
     "sourcesChecked": 32,
     "sourcesFailed": [
       "la-ldh",
       "me-dhhs",
       "ms-msdh",
+      "mt-dphhs",
+      "grassroots-hr",
       "cook-me",
       "santaclara-me",
       "sandiego-me",
