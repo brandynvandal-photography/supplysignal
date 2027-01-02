@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T06:24:13.861Z",
+  "generated": "2027-01-02T09:14:08.027Z",
   "disclaimer": "Aggregated from public reporting and not independently verified. Many changes in local drug supply are never publicly announced, and reporting lags reality. No alerts does not mean a safe supply.",
   "counties": {
     "10001": {
@@ -2065,7 +2065,7 @@
       "s": "IL",
       "c": 0,
       "sev": null,
-      "t": "2027-01-02T06:24:13.845Z"
+      "t": "2027-01-02T09:14:08.025Z"
     },
     "17033": {
       "n": "Crawford County",
@@ -13510,7 +13510,7 @@
       "s": "PA",
       "c": 0,
       "sev": null,
-      "t": "2027-01-02T06:24:13.860Z"
+      "t": "2027-01-02T09:14:08.026Z"
     },
     "42005": {
       "n": "Armstrong County",
@@ -13853,7 +13853,7 @@
       "s": "PA",
       "c": 0,
       "sev": null,
-      "t": "2027-01-02T06:24:13.846Z"
+      "t": "2027-01-02T09:14:08.026Z"
     },
     "42103": {
       "n": "Pike County",
@@ -15015,7 +15015,7 @@
       "s": "TN",
       "c": 0,
       "sev": null,
-      "t": "2027-01-02T06:24:13.842Z"
+      "t": "2027-01-02T09:14:08.022Z"
     },
     "47067": {
       "n": "Hancock County",
@@ -20734,7 +20734,7 @@
       "s": "AZ",
       "c": 0,
       "sev": null,
-      "t": "2027-01-02T06:24:13.844Z"
+      "t": "2027-01-02T09:14:08.024Z"
     },
     "04015": {
       "n": "Mohave County",
@@ -21441,7 +21441,7 @@
       "s": "CA",
       "c": 0,
       "sev": null,
-      "t": "2027-01-02T06:24:13.844Z"
+      "t": "2027-01-02T09:14:08.025Z"
     },
     "06039": {
       "n": "Madera County",
