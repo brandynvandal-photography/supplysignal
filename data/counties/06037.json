@@ -4,16 +4,18 @@
   "state": "CA",
   "clusters": [],
   "coverage": {
-    "lastScan": "2027-01-01T21:22:52.917Z",
+    "lastScan": "2027-01-02T00:31:28.717Z",
     "windowDays": 365,
     "sourcesChecked": 32,
     "sourcesFailed": [
       "la-ldh",
       "me-dhhs",
       "ms-msdh",
+      "rebel-hr",
       "cook-me",
       "santaclara-me",
-      "sandiego-me"
+      "sandiego-me",
+      "google-news"
     ],
     "scanned": true,
     "disclaimer": "Aggregated from public reporting and not independently verified. Many changes in local drug supply are never publicly announced, and reporting lags reality. No alerts does not mean a safe supply."
