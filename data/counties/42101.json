@@ -4,15 +4,13 @@
   "state": "PA",
   "clusters": [],
   "coverage": {
-    "lastScan": "2027-01-02T15:21:58.319Z",
+    "lastScan": "2027-01-02T18:16:46.095Z",
     "windowDays": 365,
     "sourcesChecked": 33,
     "sourcesFailed": [
       "la-ldh",
       "me-dhhs",
       "ms-msdh",
-      "mt-dphhs",
-      "grassroots-hr",
       "cook-me",
       "santaclara-me",
       "sandiego-me",
